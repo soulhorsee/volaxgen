@@ -305,6 +305,7 @@ def _draw_sprite(
         new_sprite.blit(sprites.sprites[f"lineart_df_{cat_sprite}"], (0, 0))
     elif dead:
         new_sprite.blit(sprites.sprites[f"lineart_sc_{cat_sprite}"], (0, 0))
+<<<<<<< Updated upstream
     # draw skin and scar masks
     blendmode = pygame.BLEND_RGBA_MIN
     sprite_name = f"{get_spritesheet(sprites.SKIN_DATA)}{cat.pelt.skin}_{cat_sprite}"
@@ -312,6 +313,32 @@ def _draw_sprite(
         sprites.sprites[sprite_name],
         (0, 0),
     )
+=======
+    
+    # draw eyes & scars
+    palette = sprites.EYE_COLOR_PALETTES[cat.pelt.eye_colour]
+    
+    for eye_part in ["GLOW","UPPER","LOWER","FULLGLOW"]:
+        sprite_name = (
+            f"{get_spritesheet(sprites.EYE_MASK_DATA)}{eye_part}_{cat_sprite}"
+        )
+        eyes = sprites.sprites[sprite_name].copy()
+        eyes.fill(palette[eye_part.lower()], special_flags=pygame.BLEND_RGBA_MULT)
+        new_sprite.blit(eyes, (0, 0))
+        
+        if cat.pelt.eye_colour2 != None:
+            palette2 = sprites.EYE_COLOR_PALETTES[cat.pelt.eye_colour2]
+            heterochromia_name = (
+                f"{get_spritesheet(sprites.EYE_MASK_DATA)}{eye_part}_{cat_sprite}"
+            )
+            eyes2 = sprites.sprites[heterochromia_name].copy()
+            
+            eyes2.blit(
+                sprites.sprites[f"heterochromiamask_{cat_sprite}"],
+                (0, 0),
+                special_flags=pygame.BLEND_RGBA_MULT,
+            )
+>>>>>>> Stashed changes
 
     if not scars_hidden:
         for scar in cat.pelt.scars:
