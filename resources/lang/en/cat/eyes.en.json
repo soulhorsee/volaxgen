@@ -1,201 +1,209 @@
 {
     "en": {
         "__comment__": "'one' describes a single eye in case of heterochromia, 'many' is used otherwise",
-        "YELLOW": {
-            "one": "yellow",
-            "many": "yellow"
+        "INFERNO": {
+            "one": "blazing red",
+            "many": "blazing red"
+        },
+        "FIREFLY": {
+            "one": "firefly orange",
+            "many": "firefly orange"
+        },
+        "RED": {
+            "one": "red",
+            "many": "red"
+        },
+        "SCARLET": {
+            "one": "scarlet",
+            "many": "scarlet"
+        },
+        "VAMPIRE": {
+            "one": "vampiric red",
+            "many": "vampiric red"
+        },
+        "SWEET": {
+            "one": "sweet orange",
+            "many": "sweet orange"
+        },
+        "FLAME": {
+            "one": "flame orange",
+            "many": "flame orange"
         },
         "AMBER": {
             "one": "amber",
             "many": "amber"
         },
-        "HAZEL": {
-            "one": "hazel",
-            "many": "hazel"
+        "CANDLE": {
+            "one": "candlelit orange",
+            "many": "candlelit orange"
         },
-        "PALEGREEN": {
-            "one": "pale green",
-            "many": "pale green"
+        "HONEY": {
+            "one": "honey yellow",
+            "many": "honey yellow"
+        },
+        "SUNLIGHT": {
+            "one": "sunlit yellow",
+            "many": "sunlit yellow"
+        },
+        "WARM": {
+            "one": "warm yellow",
+            "many": "warm yellow"
+        },
+        "YELLOW": {
+            "one": "yellow",
+            "many": "yellow"
+        },
+        "MOON": {
+            "one": "moon",
+            "many": "moon"
+        },
+        "GOLD": {
+            "one": "golden",
+            "many": "golden"
+        },
+        "LEMON": {
+            "one": "lemon yellow",
+            "many": "lemon yellow"
+        },
+        "CLOVER": {
+            "one": "clover green",
+            "many": "clover green"
+        },
+        "SOURGRASS": {
+            "one": "sourgrass green",
+            "many": "sourgrass green"
+        },
+        "MINT": {
+            "one": "mint",
+            "many": "mint"
         },
         "GREEN": {
             "one": "green",
             "many": "green"
         },
+        "LIME": {
+            "one": "lime",
+            "many": "lime"
+        },
+        "WATERLEAF": {
+            "one": "pond green",
+            "many": "pond green"
+        },
+        "EMERALD": {
+            "one": "emerald",
+            "many": "emerald"
+        },
+        "VIRIDIAN": {
+            "one": "viridian",
+            "many": "viridian"
+        },
+        "ICE": {
+            "one": "ice",
+            "many": "icy"
+        },
+        "LIGHTBLUE": {
+            "one": "light blue",
+            "many": "light blue"
+        },
+        "SKY": {
+            "one": "sunlit blue",
+            "many": "sunlit blue"
+        },
+        "TEAL": {
+            "one": "teal",
+            "many": "teal"
+        },
         "BLUE": {
             "one": "blue",
             "many": "blue"
+        },
+        "SAPPHIRE": {
+            "one": "sapphire",
+            "many": "sapphire"
         },
         "DARKBLUE": {
             "one": "dark blue",
             "many": "dark blue"
         },
-        "GREY": {
-            "one": "gray",
-            "many": "gray"
+        "DEEP": {
+            "one": "deep blue",
+            "many": "deep blue"
         },
-        "CYAN": {
-            "one": "cyan",
-            "many": "cyan"
+		"INK": {
+            "one": "inky purple",
+            "many": "inky purple"
         },
-        "EMERALD": {
-            "one": "emerald-green",
-            "many": "emerald-green"
+		"HEATHER": {
+            "one": "heather",
+            "many": "heather"
         },
-        "PALEBLUE": {
-            "one": "pale blue",
-            "many": "pale blue"
+		"LAVENDER": {
+            "one": "lavender",
+            "many": "lavender"
         },
-        "PALEYELLOW": {
-            "one": "pale yellow",
-            "many": "pale yellow"
+		"PURPLE": {
+            "one": "purple",
+            "many": "purple"
         },
-        "GOLD": {
-            "one": "gold",
-            "many": "gold"
+		"ROYAL": {
+            "one": "royal",
+            "many": "royal"
         },
-        "HEATHERBLUE": {
-            "one": "heather blue",
-            "many": "heather blue"
+		"HOLLOW": {
+            "one": "wisteria purple",
+            "many": "wisteria purple"
         },
-        "COPPER": {
-            "one": "copper",
-            "many": "copper"
+		"MAUVE": {
+            "one": "mauve",
+            "many": "mauve"
         },
-        "SAGE": {
-            "one": "sage",
-            "many": "sage"
+		"CANDY": {
+            "one": "floral pink",
+            "many": "floral pink"
         },
-        "COBALT": {
-            "one": "cobalt blue",
-            "many": "cobalt blue"
+		"PINK": {
+            "one": "pink",
+            "many": "pink"
         },
-        "SUNLITICE": {
-            "one": "sunlit ice",
-            "many": "sunlit ice"
+        "HYDRANGEA": {
+            "one": "hydrangea pink",
+            "many": "hydrangea pink"
         },
-        "GREENYELLOW": {
-            "one": "green-yellow",
-            "many": "green-yellow"
+        "BLOSSOM": {
+            "one": "blossom",
+            "many": "blossom"
         },
-        "BRONZE": {
-            "one": "bronze",
-            "many": "bronze"
+        "SAKURA": {
+            "one": "sakura",
+            "many": "sakura"
         },
         "SILVER": {
             "one": "silver",
             "many": "silver"
         },
-        "ORANGE": {
-            "one": "orange",
-            "many": "orange"
+        "BRONZE": {
+            "one": "bronze",
+            "many": "bronze"
         },
-        "DAWN": {
-            "one": "dawn",
-            "many": "dawn"
+		"GREY": {
+            "one": "grey",
+            "many": "grey"
         },
-        "DUSK": {
-            "one": "dusk",
-            "many": "dusk"
+		"WHITE": {
+            "one": "white",
+            "many": "white"
         },
-        "AURORA": {
-            "one": "aurora",
-            "many": "aurora"
+		"ECHO": {
+            "one": "moonlit black",
+            "many": "moonlit black"
         },
-        "FOREST": {
-            "one": "forest green",
-            "many": "forest green"
+		"DEMONIC": {
+            "one": "dark red",
+            "many": "dark red"
         },
-        "MUSTARD": {
-            "one": "mustard-yellow",
-            "many": "mustard-yellow"
-        },
-        "EARTHY": {
-            "one": "earthy brown",
-            "many": "earthy brown"
-        },
-        "SEA": {
-            "one": "sea blue",
-            "many": "sea blue"
-        },
-        "BLUEBELL": {
-            "one": "bluebell",
-            "many": "bluebell"
-        },
-		"OLIVE": {
-            "one": "olive",
-            "many": "olive"
-        },
-		"CATTAIL": {
-            "one": "cattail green",
-            "many": "cattail green"
-        },
-		"GRASSYGREEN": {
-            "one": "grassy green",
-            "many": "grassy green"
-        },
-		"FERN": {
-            "one": "fern green",
-            "many": "fern green"
-        },
-		"LICHEN": {
-            "one": "lichen green",
-            "many": "lichen green"
-        },
-		"MOSSY": {
-            "one": "mossy green",
-            "many": "mossy green"
-        },
-		"LEAF": {
-            "one": "leaf green",
-            "many": "leaf green"
-        },
-		"AQUAMARINE": {
-            "one": "aquamarine",
-            "many": "aquamarine"
-        },
-		"CACTUS": {
-            "one": "cactus green",
-            "many": "cactus green"
-        },
-        "MAPLE": {
-            "one": "light maple",
-            "many": "light maple"
-        },
-        "LIME": {
-            "one": "lime green",
-            "many": "lime green"
-        },
-        "SAND": {
-            "one": "sand brown",
-            "many": "sand brown"
-        },
-        "PERIWINKLE": {
-            "one": "periwinkle blue",
-            "many": "periwinkle blue"
-        },
-        "WILDFIRE": {
-            "one": "wildfire orange",
-            "many": "wildfire orange"
-        },
-		"WALNUT": {
-            "one": "walnut brown",
-            "many": "walnut brown"
-        },
-		"SWAMP": {
-            "one": "swampy green",
-            "many": "swampy green"
-        },
-		"ALGAE": {
-            "one": "algae green",
-            "many": "algae green"
-        },
-		"STORM": {
-            "one": "stormy gray",
-            "many": "stormy gray"
-        },
-		"PERIDOT": {
-            "one": "peridot green",
-            "many": "peridot green"
+		"ULTRAMARINE": {
+            "one": "ultramarine",
+            "many": "ultramarine"
         }
     }
 }

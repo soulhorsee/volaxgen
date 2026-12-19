@@ -207,36 +207,14 @@ def _draw_sprite(
             (0, 0),
         )
 
-    # draw eyes & scars
-    sprite_name = (
-        f"{get_spritesheet(sprites.EYE_DATA)}{cat.pelt.eye_colour}_{cat_sprite}"
+# draw skin and scar masks
+    blendmode = pygame.BLEND_RGBA_MIN
+    sprite_name = f"{get_spritesheet(sprites.SKIN_DATA)}{cat.pelt.skin}_{cat_sprite}"
+    new_sprite.blit(
+        sprites.sprites[sprite_name],
+        (0, 0),
     )
-    eyes = sprites.sprites[sprite_name].copy()
-    new_sprite.blit(eyes, (0, 0))
-    if cat.pelt.eye_colour2 != None:
-        heterochromia_name = (
-            f"{get_spritesheet(sprites.EYE_DATA)}{cat.pelt.eye_colour2}_{cat_sprite}"
-        )
-        eyes2 = sprites.sprites[heterochromia_name].copy()
-        eyes2.blit(
-            sprites.sprites[f"heterochromiamask_{cat_sprite}"],
-            (0, 0),
-            special_flags=pygame.BLEND_RGBA_MULT,
-        )
 
-        # Add eye onto cat
-        new_sprite.blit(eyes2, (0, 0))
-
-    if not scars_hidden:
-        for scar in cat.pelt.scars:
-            if scar in cat.pelt.general_scars:
-                sprite_name = (
-                    f"{sprites.SCAR_DATA['spritesheet'][0]}{scar}_{cat_sprite}"
-                )
-                new_sprite.blit(
-                    sprites.sprites[sprite_name],
-                    (0, 0),
-                )
 
     # setting the lineart color to override on accessories & missing bits
     lineart_color = (
@@ -288,6 +266,19 @@ def _draw_sprite(
                     out.set_at((x, y), color)
         return out
 
+    if not scars_hidden:
+        for scar in cat.pelt.scars:
+            sprite_name = f"{sprites.SCAR_DATA['spritesheet'][1]}{scar}_{cat_sprite}"
+            new_sprite.blit(
+                _recolor_lineart(
+                    sprites.sprites[sprite_name],
+                    lineart_color,
+                    gradient_surface,
+                ),
+                (0, 0),
+                special_flags=blendmode,
+            )
+
     # draw line art
     if game_setting_get("shaders") and not dead:
         new_sprite.blit(
@@ -305,26 +296,35 @@ def _draw_sprite(
         new_sprite.blit(sprites.sprites[f"lineart_df_{cat_sprite}"], (0, 0))
     elif dead:
         new_sprite.blit(sprites.sprites[f"lineart_sc_{cat_sprite}"], (0, 0))
-    # draw skin and scar masks
-    blendmode = pygame.BLEND_RGBA_MIN
-    sprite_name = f"{get_spritesheet(sprites.SKIN_DATA)}{cat.pelt.skin}_{cat_sprite}"
-    new_sprite.blit(
-        sprites.sprites[sprite_name],
-        (0, 0),
-    )
-
-    if not scars_hidden:
-        for scar in cat.pelt.scars:
-            sprite_name = f"{sprites.SCAR_DATA['spritesheet'][1]}{scar}_{cat_sprite}"
-            new_sprite.blit(
-                _recolor_lineart(
-                    sprites.sprites[sprite_name],
-                    lineart_color,
-                    gradient_surface,
-                ),
-                (0, 0),
-                special_flags=blendmode,
+    
+    # draw eyes & scars
+    palette = sprites.EYE_COLOR_PALETTES[cat.pelt.eye_colour]
+    
+    for eye_part in ["GLOW","UPPER","LOWER"]:
+        sprite_name = (
+            f"{get_spritesheet(sprites.EYE_MASK_DATA)}{eye_part}_{cat_sprite}"
+        )
+        eyes = sprites.sprites[sprite_name].copy()
+        eyes.fill(palette[eye_part.lower()], special_flags=pygame.BLEND_RGBA_MULT)
+        new_sprite.blit(eyes, (0, 0))
+        
+        if cat.pelt.eye_colour2 != None:
+            palette2 = sprites.EYE_COLOR_PALETTES[cat.pelt.eye_colour2]
+            heterochromia_name = (
+                f"{get_spritesheet(sprites.EYE_MASK_DATA)}{eye_part}_{cat_sprite}"
             )
+            eyes2 = sprites.sprites[heterochromia_name].copy()
+            
+            eyes2.blit(
+                sprites.sprites[f"heterochromiamask_{cat_sprite}"],
+                (0, 0),
+                special_flags=pygame.BLEND_RGBA_MULT,
+            )
+
+            # Add eye onto cat
+            eyes2.fill(palette2[eye_part.lower()], special_flags=pygame.BLEND_RGBA_MULT)
+            
+            new_sprite.blit(eyes2, (0, 0))
 
     # draw accessories
     from scripts.cat.pelts import Pelt

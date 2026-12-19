@@ -1,0 +1,257 @@
+{
+    "INFERNO": {
+        "glow": "#FF3C00",
+        "upper": "#FF0000",
+        "lower": "#FFEF00"
+    },
+    "FIREFLY": {
+        "glow": "#FF8F5F",
+        "upper": "#FF5346",
+        "lower": "#FFCB79"
+    },
+    "RED": {
+        "glow": "#FF1E27",
+        "upper": "#AD141B",
+        "lower": "#FF1E27"
+        },
+    "SCARLET": {
+        "glow": "#E31C47",
+        "upper": "#C71D40",
+        "lower": "#FF1A4F"
+        },
+    "VAMPIRE": {
+        "glow": "#D63C49",
+        "upper": "#782234",
+        "lower": "#D63C49"
+        },
+    "SWEET": {
+        "glow": "#FF5F62",
+        "upper": "#FF5F62",
+        "lower": "#FF9D56"
+        },
+    "FLAME": {
+        "glow": "#FF7E00",
+        "upper": "#FF4006",
+        "lower": "#FF7E00"
+        },
+    "AMBER": {
+        "glow": "#FF8E09",
+        "upper": "#FF4800",
+        "lower": "#FFD512"
+        },
+    "CANDLE": {
+        "glow": "#FF6600",
+        "upper": "#FF6600",
+        "lower": "#FFF668"
+        },
+    "HONEY": {
+        "glow": "#FFD43A",
+        "upper": "#FFAB27",
+        "lower": "#FFFC4C"
+        },
+    "SUNLIGHT": {
+        "glow": "#FEFF7B",
+        "upper": "#FEFF7B",
+        "lower": "#FFFFFF"
+        },
+    "WARM": {
+        "glow": "#FFE586",
+        "upper": "#FFCC91",
+        "lower": "#FEFF7B"
+        },
+    "YELLOW": {
+        "glow": "#FFD812",
+        "upper": "#FFBF13",
+        "lower": "#FFF011"
+        },
+    "MOON": {
+        "glow": "#FFF598",
+        "upper": "#FFEE75",
+        "lower": "#FFFCBA"
+        },
+    "GOLD": {
+        "glow": "#F7CD08",
+        "upper": "#EF9B0F",
+        "lower": "#FFFF00"
+        },
+    "LEMON": {
+        "glow": "#CBDC00",
+        "upper": "#ACBA00",
+        "lower": "#EBFF00"
+        },
+    "CLOVER": {
+        "glow": "#99C413",
+        "upper": "#3B8A25",
+        "lower": "#F7FF00"
+        },
+    "SOURGRASS": {
+        "glow": "#72DC4C",
+        "upper": "#60BA40",
+        "lower": "#84FF58"
+        },
+    "MINT": {
+        "glow": "#1FFF9C",
+        "upper": "#2E8F40",
+        "lower": "#1FFF9C"
+        },
+    "GREEN": {
+        "glow": "#05CC00",
+        "upper": "#049900",
+        "lower": "#07FF00"
+        },
+    "LIME": {
+        "glow": "#07FF00",
+        "upper": "#07FF00",
+        "lower": "#FFFFFF"
+        },
+    "WATERLEAF": {
+        "glow": "#20E8C8",
+        "upper": "#3A7F79",
+        "lower": "#20E8C8"
+        },
+    "EMERALD": {
+        "glow": "#74FF94",
+        "upper": "#3A7F79",
+        "lower": "#6BEB88"
+        },
+    "VIRIDIAN": {
+        "glow": "#67EBBA",
+        "upper": "#25524E",
+        "lower": "#469E84"
+        },
+    "ICE": {
+        "glow": "#8AE9FF",
+        "upper": "#8AE9FF",
+        "lower": "#FFFFFF"
+        },
+    "LIGHTBLUE": {
+        "glow": "#46DAFF",
+        "upper": "#6BB6FF",
+        "lower": "#21FEFF"
+        },
+    "SKY": {
+        "glow": "#67D7FF",
+        "upper": "#67D7FF",
+        "lower": "#FEFF7B"
+        },
+    "TEAL": {
+        "glow": "#35C4C4",
+        "upper": "#498AA1",
+        "lower": "#20FFE6"
+        },
+    "BLUE": {
+        "glow": "#39C2FF",
+        "upper": "#2E8DD4",
+        "lower": "#39C2FF"
+        },
+    "SAPPHIRE": {
+        "glow": "#8BB0FF",
+        "upper": "#5258FF",
+        "lower": "#8BB0FF"
+        },
+    "DARKBLUE": {
+        "glow": "#4959C0",
+        "upper": "#313C82",
+        "lower": "#6076FF"
+        },
+    "DEEP": {
+        "glow": "#3A64A6",
+        "upper": "#33324D",
+        "lower": "#4097FF"
+        },
+    "INK": {
+        "glow": "#944AB4",
+        "upper": "#523D69",
+        "lower": "#D756FF"
+        },
+    "HEATHER": {
+        "glow": "#9C6EB6",
+        "upper": "#6B4085",
+        "lower": "#CD9DE6"
+        },
+    "LAVENDER": {
+        "glow": "#B5A3E6",
+        "upper": "#B5A3E6",
+        "lower": "#F7EDFF"
+        },
+    "PURPLE": {
+        "glow": "#A236D2",
+        "upper": "#802BA6",
+        "lower": "#C441FF"
+        },
+    "ROYAL": {
+        "glow": "#6D2769",
+        "upper": "#3C1854",
+        "lower": "#9E377F"
+        },
+    "HOLLOW": {
+        "glow": "#AA5DBA",
+        "upper": "#96479E",
+        "lower": "#BF73D6"
+        },
+    "MAUVE": {
+        "glow": "#EA8DB2",
+        "upper": "#D66FA3",
+        "lower": "#FFABC0"
+        },
+    "CANDY": {
+        "glow": "#FFA0A6",
+        "upper": "#D66FA3",
+        "lower": "#FFBFAB"
+        },
+    "PINK": {
+        "glow": "#FF90C9",
+        "upper": "#FF70B5",
+        "lower": "#FFB1DC"
+        },
+    "HYDRANGEA": {
+        "glow": "#FF77CD",
+        "upper": "#FF50C6",
+        "lower": "#FF9FD4"
+        },
+    "BLOSSOM": {
+        "glow": "#3a3865",
+        "upper": "#FFB6DB",
+        "lower": "#FFFFFF"
+        },
+    "SAKURA": {
+        "glow": "#FFC2C3",
+        "upper": "#FFA8A9",
+        "lower": "#FFDCDD"
+        },
+    "SILVER": {
+        "glow": "#BBBBBB",
+        "upper": "#787878",
+        "lower": "#FFFFFF"
+        },
+    "BRONZE": {
+        "glow": "#DE9447",
+        "upper": "#BD5932",
+        "lower": "#FFCF5C"
+        },
+    "GREY": {
+        "glow": "#135271",
+        "upper": "#4D4D4D",
+        "lower": "#858585"
+        },
+    "WHITE": {
+        "glow": "#FFFFFF",
+        "upper": "#E3E3E3",
+        "lower": "#FFFFFF"
+        },
+    "ECHO": {
+        "glow": "#FFFFFF",
+        "upper": "#262626",
+        "lower": "#FFFFFF"
+        },
+    "DEMONIC": {
+        "glow": "#A80000",
+        "upper": "#210000",
+        "lower": "#A80000"
+        },
+    "ULTRAMARINE": {
+        "glow": "#0C00B3",
+        "upper": "#03002B",
+        "lower": "#0C00B3"
+        }
+}

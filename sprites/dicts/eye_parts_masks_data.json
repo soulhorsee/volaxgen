@@ -1,0 +1,11 @@
+{
+    "spritesheet": "eye_parts_masks",
+    "sprite_list": [
+        [
+            "GLOW",
+            "UPPER",
+            "LOWER"
+        ]
+
+    ]
+}
